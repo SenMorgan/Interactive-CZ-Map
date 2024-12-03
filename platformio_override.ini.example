@@ -1,13 +1,6 @@
-[env]
-build_flags =
-	-D SOFTWARE_VERSION=\"0.0.1\"
-	-D HOSTNAME=\"Interactive-CZ-Map\"
-	-D AP_SSID=\"Interactive-CZ-Map\"
-	-D AP_PASSWORD=\"MyPassword\"
-
-; Optionally predefine upload_port and upload_speed
-; [env:espwroom32]
-; monitor_port = COMx
-; monitor_filters = time
-; upload_speed = 921600
-; upload_port = COMx
+; Optionally predefine port and monitoring settings
+[env:espwroom32]
+monitor_port = COMx
+monitor_filters = time
+upload_speed = 921600
+upload_port = COMx
